@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.linkersindia.net/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/li%20logo.png</image:loc>
+      <image:caption>Linkers India Logo</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/0.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/1.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.linkersindia.net/profile.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/1.jpg</image:loc>
+      <image:caption>Linkers India manufacturing facility in Asansol, West Bengal</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.linkersindia.net/products.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/prmt.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/prtc.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/prpdc.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.linkersindia.net/milled-tooth-drill-bits.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/pmt.jpg</image:loc>
+      <image:caption>Tricone Milled Tooth Drill Bits</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.linkersindia.net/tc-button-drill-bits.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/ptc.jpg</image:loc>
+      <image:caption>Tricone Tungsten Carbide Inserted Drill Bits</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.linkersindia.net/pdc-drill-bits.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.linkersindia.net/images/ppdc.jpg</image:loc>
+      <image:caption>PDC Drill Bits</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.linkersindia.net/contact.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
