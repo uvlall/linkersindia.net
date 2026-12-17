@@ -1,274 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>http://www.linkersindia.net/index.html</loc>
-    <lastmod>2015-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://www.linkersindia.net/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/li%20logo.png</image:loc>
+      <image:loc>https://www.linkersindia.net/images/li%20logo.png</image:loc>
+      <image:caption>Linkers India Logo</image:caption>
     </image:image>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/0.jpg</image:loc>
+      <image:loc>https://www.linkersindia.net/images/0.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/1.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/4.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/9.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/10.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/11.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/hmt.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/hpdc.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/htc.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/hmt2-crop-u6529.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/hmt3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/linkedin.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/google-plus.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/facebook.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/rss.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/l.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/g.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/f.png</image:loc>
+      <image:loc>https://www.linkersindia.net/images/1.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>http://www.linkersindia.net/profile.html</loc>
-    <lastmod>2015-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://www.linkersindia.net/profile.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/li%20logo.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/1.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/l.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/g.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/f.png</image:loc>
+      <image:loc>https://www.linkersindia.net/images/1.jpg</image:loc>
+      <image:caption>Linkers India manufacturing facility in Asansol, West Bengal</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>http://www.linkersindia.net/products.html</loc>
-    <lastmod>2015-04-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://www.linkersindia.net/products.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/li%20logo.png</image:loc>
+      <image:loc>https://www.linkersindia.net/images/prmt.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/l.png</image:loc>
+      <image:loc>https://www.linkersindia.net/images/prtc.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/g.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/f.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/prmt.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/prtc.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/prpdc.jpg</image:loc>
+      <image:loc>https://www.linkersindia.net/images/prpdc.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>http://www.linkersindia.net/contact.html</loc>
-    <lastmod>2015-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://www.linkersindia.net/milled-tooth-drill-bits.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/li%20logo.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/1.jpg</image:loc>
-      <image:caption>Linkers India established in 1980 is a leading drill bits manufacturer for mining, water well and exploration industries throughout the world.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/l.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/g.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/f.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/ic_action_call.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/ic_action_email.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/ic_action_alarms.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/ic_action_place.png</image:loc>
+      <image:loc>https://www.linkersindia.net/images/pmt.jpg</image:loc>
+      <image:caption>Tricone Milled Tooth Drill Bits</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>http://www.linkersindia.net/milled-tooth-drill-bits.html</loc>
-    <lastmod>2015-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://www.linkersindia.net/tc-button-drill-bits.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/li%20logo.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/l.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/g.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/f.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt1.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt4.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt6.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt7.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/mt8.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/pmt.jpg</image:loc>
+      <image:loc>https://www.linkersindia.net/images/ptc.jpg</image:loc>
+      <image:caption>Tricone Tungsten Carbide Inserted Drill Bits</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>http://www.linkersindia.net/tc-button-drill-bits.html</loc>
-    <lastmod>2015-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://www.linkersindia.net/pdc-drill-bits.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
     <image:image>
-      <image:loc>http://www.linkersindia.net/images/li%20logo.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/l.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/g.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/f.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/tc1.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/tc2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/tc3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/tc4.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/tc5.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/tc6.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/tc7.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/ptc.jpg</image:loc>
+      <image:loc>https://www.linkersindia.net/images/ppdc.jpg</image:loc>
+      <image:caption>PDC Drill Bits</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>http://www.linkersindia.net/pdc-drill-bits.html</loc>
-    <lastmod>2015-05-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/li%20logo.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/l.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/g.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/f.png</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/pdc1.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/pdc20.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/pdc3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/pdc4.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>http://www.linkersindia.net/images/ppdc.jpg</image:loc>
-    </image:image>
+    <loc>https://www.linkersindia.net/contact.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
